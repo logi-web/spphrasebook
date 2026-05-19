@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior-y: contain;
+}
+
+body {
+  font-family: 'Roboto Flex', 'Roboto', system-ui, -apple-system, sans-serif;
+  background: #FFF8F6;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Hide scrollbar on the horizontal chip strip while keeping scroll */
+*::-webkit-scrollbar {
+  display: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}

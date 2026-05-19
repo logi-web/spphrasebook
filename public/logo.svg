@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#8E4A2E"/>
+  <text x="256" y="335"
+        font-family="'Roboto Flex', 'Roboto', system-ui, -apple-system, sans-serif"
+        font-size="220"
+        font-weight="600"
+        text-anchor="middle"
+        fill="#FFDBCB"
+        letter-spacing="-10">Sp</text>
+</svg>
